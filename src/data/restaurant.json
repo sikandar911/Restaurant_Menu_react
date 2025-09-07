@@ -1,0 +1,38 @@
+{
+    "restaurant": {
+        "name": "Thanda Gorom UK",
+        "description": "A Bengali juice, tea, coffee shop with snacks and seasonal foods",
+        "tagline": "Authentic Bengali Flavors in the Heart of London",
+        "address": {
+            "street": "Unit B Shop 34 Plashet Grove",
+            "city": "London",
+            "country": "United Kingdom",
+            "full": "Unit B Shop 34 Plashet Grove, London, United Kingdom"
+        },
+        "contact": {
+            "email": "info@thandagoromuk.com",
+            "phone": "+44 20 1234 5678"
+        },
+        "theme": {
+            "primaryColor": "#3c9a42",
+            "secondaryColor": "#452825",
+            "accentColor": "#f29342"
+        },
+        "hours": {
+            "monday": "9:00 AM - 9:00 PM",
+            "tuesday": "9:00 AM - 9:00 PM",
+            "wednesday": "9:00 AM - 9:00 PM",
+            "thursday": "9:00 AM - 9:00 PM",
+            "friday": "9:00 AM - 10:00 PM",
+            "saturday": "9:00 AM - 10:00 PM",
+            "sunday": "10:00 AM - 8:00 PM"
+        },
+        "specialties": [
+            "Traditional Bengali Teas",
+            "Fresh Fruit Juices",
+            "Authentic Bengali Snacks",
+            "Seasonal Specials",
+            "Bubble Tea"
+        ]
+    }
+}

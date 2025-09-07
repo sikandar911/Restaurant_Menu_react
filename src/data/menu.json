@@ -1,0 +1,421 @@
+{
+    "categories": [
+        {
+            "id": "tea",
+            "name": "Tea Items",
+            "emoji": "🍵",
+            "items": [
+                {
+                    "id": "spice-tea",
+                    "name": "Spice Teas",
+                    "price": 1.50,
+                    "description": "Aromatic blend of traditional spices"
+                },
+                {
+                    "id": "deshi-cha",
+                    "name": "Deshi Cha",
+                    "price": 1.50,
+                    "description": "Pure Bengali Bliss"
+                },
+                {
+                    "id": "bullet-tea",
+                    "name": "Bullet Tea",
+                    "price": 1.50,
+                    "description": "Kickstart with Power Sugar"
+                },
+                {
+                    "id": "tetul-tea",
+                    "name": "Tetul Tea",
+                    "price": 1.50,
+                    "description": "Tangy Twist of Tetul"
+                },
+                {
+                    "id": "black-tea",
+                    "name": "Black Tea",
+                    "price": 1.50,
+                    "description": "Classic & Bold Brew"
+                },
+                {
+                    "id": "malta-tea",
+                    "name": "Malta Tea",
+                    "price": 1.50,
+                    "description": "Citrusy Treat in a Cup"
+                },
+                {
+                    "id": "chill-tea",
+                    "name": "Chill Tea",
+                    "price": 1.50,
+                    "description": "Relaxing herbal blend"
+                },
+                {
+                    "id": "lemon-tea",
+                    "name": "Lemon Tea",
+                    "price": 1.50,
+                    "description": "Light and Tangy Black Tea with a Citrus Kiss"
+                },
+                {
+                    "id": "jolpai-tea",
+                    "name": "Jolpai Tea",
+                    "price": 1.50,
+                    "description": "Olive's Bitter-Sweet Surprise"
+                }
+            ]
+        },
+        {
+            "id": "coffee",
+            "name": "Coffee Items",
+            "emoji": "☕",
+            "items": [
+                {
+                    "id": "cold-chocolate",
+                    "name": "Cold Chocolate",
+                    "price": 2.00,
+                    "description": "Cool Choco Cravings"
+                },
+                {
+                    "id": "coffee",
+                    "name": "Coffee",
+                    "price": 1.50,
+                    "description": "Simple, Strong, Satisfying"
+                },
+                {
+                    "id": "cold-coffee",
+                    "name": "Cold Coffee",
+                    "price": 3.00,
+                    "description": "Chilled Caffeine Delight"
+                },
+                {
+                    "id": "hot-chocolate",
+                    "name": "Hot Chocolate",
+                    "price": 3.00,
+                    "description": "Warm, Creamy Comfort"
+                }
+            ]
+        },
+        {
+            "id": "bubble-tea",
+            "name": "Bubble Tea",
+            "emoji": "🧋",
+            "items": [
+                {
+                    "id": "passion-fruit-bubble",
+                    "name": "Passion Fruit",
+                    "price": 3.00,
+                    "description": "Refreshing tropical bubble tea"
+                },
+                {
+                    "id": "strawberry-bubble",
+                    "name": "Strawberry",
+                    "price": 3.00,
+                    "description": "Sweet strawberry bubble tea"
+                },
+                {
+                    "id": "mango-bubble",
+                    "name": "Mango",
+                    "price": 3.00,
+                    "description": "Tropical mango bubble tea"
+                },
+                {
+                    "id": "lychee-bubble",
+                    "name": "Lychee",
+                    "price": 3.00,
+                    "description": "Exotic lychee bubble tea"
+                },
+                {
+                    "id": "tapioca-any-flavor",
+                    "name": "Tapioca with Any Flavour",
+                    "price": 4.50,
+                    "description": "Customize with your favorite flavor"
+                }
+            ]
+        },
+        {
+            "id": "milkshakes-lassi",
+            "name": "Milkshake & Lassi",
+            "emoji": "🥤",
+            "items": [
+                {
+                    "id": "oreo-milkshake",
+                    "name": "Oreo Milkshake",
+                    "price": 3.50,
+                    "description": "Creamy milkshake with crushed Oreos"
+                },
+                {
+                    "id": "lassi",
+                    "name": "Lassi",
+                    "price": 3.00,
+                    "description": "Traditional yogurt-based drink"
+                },
+                {
+                    "id": "banana-milkshake",
+                    "name": "Banana Milkshake",
+                    "price": 3.50,
+                    "description": "Rich and creamy banana shake"
+                },
+                {
+                    "id": "watermelon-milkshake",
+                    "name": "Watermelon Milkshake",
+                    "price": 3.50,
+                    "description": "Refreshing watermelon shake"
+                },
+                {
+                    "id": "mango-milkshake",
+                    "name": "Mango Milkshake",
+                    "price": 3.50,
+                    "description": "Tropical mango shake"
+                },
+                {
+                    "id": "strawberry-milkshake",
+                    "name": "Strawberry Milkshake",
+                    "price": 4.00,
+                    "description": "Fresh strawberry milkshake"
+                },
+                {
+                    "id": "chocolate-milkshake",
+                    "name": "Chocolate Milkshake",
+                    "price": 3.50,
+                    "description": "Rich chocolate milkshake"
+                }
+            ]
+        },
+        {
+            "id": "meals",
+            "name": "Meals & Mains",
+            "emoji": "🍛",
+            "items": [
+                {
+                    "id": "rice-bowl",
+                    "name": "Rice Bowl",
+                    "price": 5.00,
+                    "description": "Fried Rice + Chicken"
+                },
+                {
+                    "id": "spaghetti",
+                    "name": "Spaghetti",
+                    "price": 3.00,
+                    "description": "Classic pasta dish"
+                },
+                {
+                    "id": "chinese-wonton",
+                    "name": "Chinese Crispy Wonton",
+                    "price": 2.00,
+                    "description": "Crispy fried wontons"
+                }
+            ]
+        },
+        {
+            "id": "juices",
+            "name": "Juice",
+            "emoji": "🍹",
+            "items": [
+                {
+                    "id": "kala-jam-juice",
+                    "name": "Kala Jam Juice",
+                    "price": 4.00,
+                    "description": "Traditional blackberry juice"
+                },
+                {
+                    "id": "watermelon-juice",
+                    "name": "Watermelon Juice",
+                    "price": 4.00,
+                    "description": "Fresh watermelon juice"
+                },
+                {
+                    "id": "mango-juice",
+                    "name": "Mango Juice",
+                    "price": 3.00,
+                    "description": "Pure mango juice"
+                },
+                {
+                    "id": "papaya-juice",
+                    "name": "Papaya Juice",
+                    "price": 3.00,
+                    "description": "Fresh papaya juice"
+                },
+                {
+                    "id": "orange-juice",
+                    "name": "Orange Juice",
+                    "price": 3.00,
+                    "description": "Fresh squeezed orange juice"
+                },
+                {
+                    "id": "carrot-juice",
+                    "name": "Carrot Juice",
+                    "price": 3.00,
+                    "description": "Healthy carrot juice"
+                },
+                {
+                    "id": "kothbel-juice",
+                    "name": "Kothbel Juice",
+                    "price": 4.00,
+                    "description": "Traditional wood apple juice"
+                },
+                {
+                    "id": "pomegranate-juice",
+                    "name": "Pomegranate Juice",
+                    "price": 3.00,
+                    "description": "Antioxidant-rich pomegranate juice"
+                },
+                {
+                    "id": "strawberry-juice",
+                    "name": "Strawberry Juice",
+                    "price": 3.50,
+                    "description": "Fresh strawberry juice"
+                },
+                {
+                    "id": "mint-lemon-juice",
+                    "name": "Mint/Lemon Juice",
+                    "price": 3.00,
+                    "description": "Refreshing mint and lemon blend"
+                }
+            ]
+        },
+        {
+            "id": "desi-delights",
+            "name": "Desi Delights",
+            "emoji": "🍧",
+            "items": [
+                {
+                    "id": "madhu-vaat",
+                    "name": "Madhu Vaat",
+                    "price": 4.00,
+                    "description": "Sweet honey rice"
+                },
+                {
+                    "id": "faluda",
+                    "name": "Faluda",
+                    "price": 4.00,
+                    "description": "Traditional Bengali dessert drink"
+                },
+                {
+                    "id": "khaja",
+                    "name": "Khaja",
+                    "price": 2.00,
+                    "description": "Crispy sweet pastry"
+                },
+                {
+                    "id": "binni-chaler-pitha",
+                    "name": "Binni Chaler Pitha",
+                    "price": 3.00,
+                    "description": "Traditional rice cake (2 pcs)"
+                },
+                {
+                    "id": "fenni",
+                    "name": "Fenni",
+                    "price": 3.00,
+                    "description": "Sweet Bengali dessert"
+                },
+                {
+                    "id": "pudding",
+                    "name": "Pudding",
+                    "price": 2.00,
+                    "description": "Creamy dessert"
+                },
+                {
+                    "id": "doi-cera",
+                    "name": "Doi Cera",
+                    "price": 4.00,
+                    "description": "Yogurt-based dessert"
+                },
+                {
+                    "id": "taal-pitha",
+                    "name": "Taal Pitha",
+                    "price": 2.00,
+                    "description": "Palm fruit cake"
+                }
+            ]
+        },
+        {
+            "id": "snacks",
+            "name": "Snacks, Rolls & Chaat",
+            "emoji": "🥙",
+            "items": [
+                {
+                    "id": "bhel-puri",
+                    "name": "Bhel Puri",
+                    "price": 4.00,
+                    "description": "Crispy puffed rice snack"
+                },
+                {
+                    "id": "chicken-beef-roll",
+                    "name": "Chicken/Beef Roll",
+                    "price": 3.00,
+                    "description": "Wrapped meat rolls"
+                },
+                {
+                    "id": "fuchka",
+                    "name": "Fuchka (Pani Puri)",
+                    "price": 5.00,
+                    "description": "Crispy shells with spiced water"
+                },
+                {
+                    "id": "kebab-roll",
+                    "name": "Kebab Roll",
+                    "price": 3.00,
+                    "description": "With Roti/Paratha"
+                },
+                {
+                    "id": "jhal-muri",
+                    "name": "Jhal Muri",
+                    "price": 2.00,
+                    "description": "Old Dhaka Style spiced puffed rice"
+                },
+                {
+                    "id": "veg-samosa-chaat",
+                    "name": "Veg Samosa Chaat",
+                    "price": 3.00,
+                    "description": "Samosa with chutneys"
+                },
+                {
+                    "id": "dahi-papdi",
+                    "name": "Dahi Papdi",
+                    "price": 3.00,
+                    "description": "Crispy wafers with yogurt"
+                },
+                {
+                    "id": "corn-chaat",
+                    "name": "Corn Chaat",
+                    "price": 3.00,
+                    "description": "Spiced corn kernels"
+                },
+                {
+                    "id": "chana-piyaju",
+                    "name": "Chana & Piyaju",
+                    "price": 2.00,
+                    "description": "Chickpeas with lentil fritters"
+                },
+                {
+                    "id": "chicken-bread",
+                    "name": "Chicken Bread",
+                    "price": 2.00,
+                    "description": "Chicken-filled bread"
+                },
+                {
+                    "id": "singra-samosa",
+                    "name": "Singra / Samosa",
+                    "price": 1.00,
+                    "description": "Fried pastries (2 pcs)"
+                }
+            ]
+        },
+        {
+            "id": "drinks",
+            "name": "Drinks & Water",
+            "emoji": "🥤",
+            "items": [
+                {
+                    "id": "water",
+                    "name": "Water",
+                    "price": 1.00,
+                    "description": "Bottled water"
+                },
+                {
+                    "id": "soft-drinks",
+                    "name": "Soft Drinks",
+                    "price": 1.00,
+                    "description": "Various carbonated drinks"
+                }
+            ]
+        }
+    ]
+}
