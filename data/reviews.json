@@ -1,0 +1,44 @@
+{
+  "reviews": [
+    {
+      "id": "r1",
+      "name": "Shohrab Hossain",
+      "rating": 5,
+      "text": "Thanda Gorom is an absolute gem! The food is truly amazing  every dish is packed with authentic Bengali flavors that instantly make you feel at home... ",
+      "date": "2025-09-13",
+      "link": "https://maps.app.goo.gl/jfx4ZTfyUe6Toqmq9"
+    },
+    {
+      "id": "r2",
+      "name": "Urme",
+      "rating": 5,
+      "text": "i have never eaten such delicious fuchka nd Falooda and jhalmuri.  Really hearty and tasty.",
+      "date": "2025-08-28",
+      "link": "https://maps.app.goo.gl/BhQ85M6RMWrsGxzbA"
+    },
+    {
+      "id": "r3",
+      "name": "Md Abdul Kader Jilani",
+      "rating": 5,
+      "text": "It’s really good atmosphere with delicious foods! 100% recommend for food lovers.",
+      "date": "2025-08-10",
+      "link": "https://maps.app.goo.gl/Hr8ZWATk6WAKQ41s6"
+    },
+    {
+      "id": "r4",
+      "name": "Sadia oishy",
+      "rating": 5,
+      "text": "Authentic Bangladeshi Faluda! Delicious, creamy faluda that tastes just like back home....",
+      "date": "2025-08-10",
+      "link": "https://maps.app.goo.gl/X2i8wJKSq9Zb7A6CA"
+    },
+    {
+      "id": "r5",
+      "name": "SL Jewel",
+      "rating": 5,
+      "text": "Very FresH, Good And Testy Food. Highly Recommend...",
+      "date": "2025-06-30",
+      "link": "https://maps.app.goo.gl/paMta2kDj7YonPai7"
+    }
+  ]
+}

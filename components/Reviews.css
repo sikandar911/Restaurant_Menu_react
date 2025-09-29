@@ -1,0 +1,110 @@
+.reviews-section {
+  padding: 40px 0;
+}
+
+.reviews-title {
+  text-align: center;
+  font-size: 1.8rem;
+  margin-bottom: 6px;
+}
+
+.reviews-sub {
+  text-align: center;
+  color: #666;
+  margin-bottom: 24px;
+}
+
+.reviews-slider {
+  display: flex;
+  gap: 16px;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  padding-bottom: 8px;
+  -webkit-overflow-scrolling: touch;
+  scroll-snap-stop: always;
+  width: 100%;
+}
+
+/* hide native scrollbar (WebKit + modern browsers) */
+.reviews-slider::-webkit-scrollbar { display: none; }
+.reviews-slider { -ms-overflow-style: none; }
+
+.review-card {
+  background: #fff;
+  border: 1px solid #eee;
+  border-radius: 12px;
+  padding: 18px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.06);
+  scroll-snap-align: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  flex: 0 0 calc((100% - 32px) / 3); /* 3 cards per full-width page minus gaps */
+  height: 300px; /* increased height */
+  min-width: 260px;
+}
+
+.review-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+}
+
+.review-name {
+  font-weight: 700;
+  color: #333;
+}
+
+.stars {
+  color: #f5b301;
+  font-size: 0.95rem;
+}
+
+.review-text {
+  color: #444;
+  margin: 10px 0 12px 0;
+  flex: 1 1 auto;
+}
+
+.review-footer {
+  display: flex;
+  justify-content: flex-end;
+}
+
+/* CTA button visible style */
+.review-cta {
+  background: #f29342;
+  color: #fff;
+  padding: 8px 12px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 700;
+  transition: transform 0.18s ease, background 0.18s ease;
+  border: 1px solid rgba(0,0,0,0.06);
+}
+.review-cta:hover {
+  transform: translateY(-3px);
+  background: #e8833a;
+}
+
+/* hover stop visual cue */
+.reviews-slider:hover .review-card { opacity: 0.98; }
+
+
+.reviews-controls { display: none; }
+
+@media (min-width: 900px) {
+  .reviews-slider {
+    justify-content: center;
+  }
+  /* desktop keep 3-per-layout (calculation in base rules) */
+}
+
+@media (max-width: 767px) {
+  /* mobile: show 2 cards per page */
+  .review-card {
+    flex: 0 0 calc((100% - 16px) / 2);
+    height: 340px; /* slightly taller on mobile */
+  }
+}

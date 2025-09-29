@@ -1,0 +1,147 @@
+{
+  "categories": [
+    {
+      "id": "tea",
+      "name": "Tea Items",
+      "emoji": "🍵",
+      "items": [
+        { "id": "spice-tea", "name": "Spice Teas", "price": 1.5, "description": "Masala magic in every sip" },
+        { "id": "deshi-cha", "name": "Deshi Cha", "price": 1.5, "description": "Pure Bengali bliss (Small £1 / Regular £1.50)" },
+        { "id": "bullet-tea", "name": "Bullet Tea", "price": 1.5, "description": "Kickstart with power sugar" },
+        { "id": "tetul-tea", "name": "Tetul Tea", "price": 1.5, "description": "Tangy twist of tetul" },
+        { "id": "black-tea", "name": "Black Tea", "price": 1.5, "description": "Classic & bold brew" },
+        { "id": "malta-tea", "name": "Malta Tea", "price": 1.5, "description": "Citrusy zest in a cup" },
+        { "id": "chili-tea", "name": "Chili Tea", "price": 1.5, "description": "Spicy heat, sassy sip" },
+        { "id": "lemon-tea", "name": "Lemon Tea", "price": 1.5, "description": "Light & tangy with a citrus kiss" },
+        { "id": "jolpai-tea", "name": "Jolpai Tea", "price": 1.5, "description": "Olive’s sour-tea surprise" }
+      ]
+    },
+    {
+      "id": "coffee",
+      "name": "Coffee Items",
+      "emoji": "☕",
+      "items": [
+        { "id": "cold-chocolate", "name": "Cold Chocolate", "price": 2.0, "description": "Cool choco cravings" },
+        { "id": "coffee", "name": "Coffee", "price": 1.5, "description": "Simple, strong, satisfying" },
+        { "id": "cold-coffee", "name": "Cold Coffee", "price": 4.0, "description": "Chilled caffeine delight" },
+        { "id": "hot-chocolate", "name": "Hot Chocolate", "price": 4.0, "description": "Warm, creamy comfort" }
+      ]
+    },
+    {
+      "id": "bubble-tea",
+      "name": "Bubble Tea",
+      "emoji": "🧋",
+      "items": [
+        { "id": "passion-fruit-bubble", "name": "Passion Fruit", "price": 4.0, "description": "Tropical tang that pops" },
+        { "id": "strawberry-bubble", "name": "Strawberry", "price": 4.0, "description": "Berrylicious sip with a bubble pop" },
+        { "id": "mango-bubble", "name": "Mango", "price": 4.0, "description": "Mango magic meets milky fun" },
+        { "id": "lychee-bubble", "name": "Lychee", "price": 4.0, "description": "Exotic sweetness in every slurp" },
+        { "id": "tapioca-any-flavor", "name": "Tapioca with any flavour", "price": 4.0, "description": "Chewy pearls + your favourite flavour" }
+      ]
+    },
+    {
+      "id": "milkshakes-lassi",
+      "name": "Milkshake & Lassi",
+      "emoji": "🥤",
+      "items": [
+        { "id": "oreo-milkshake", "name": "Oreo Milkshake", "price": 5.0, "description": "Cookie crunch cream dream" },
+        { "id": "chocolate-milkshake", "name": "Chocolate Milkshake", "price": 5.0, "description": "Choco lovers’ heaven" },
+        { "id": "banana-milkshake", "name": "Banana Milkshake", "price": 5.0, "description": "Creamy banana bliss" },
+        { "id": "watermelon-milkshake", "name": "Watermelon Milkshake", "price": 5.0, "description": "Chilled melon creamwave" },
+        { "id": "mango-milkshake", "name": "Mango Milkshake", "price": 5.0, "description": "Thick mango magic" },
+        { "id": "strawberry-milkshake", "name": "Strawberry Milkshake", "price": 5.0, "description": "Sweet strawberry swirl" },
+        { "id": "biscoff-milkshake", "name": "Biscoff Milkshake", "price": 5.0, "description": "Sip the cookie dream" },
+        { "id": "lassi", "name": "Lassi", "price": 4.0, "description": "Traditional sweet coolness" }
+      ]
+    },
+    {
+      "id": "meals",
+      "name": "Meals & Mains",
+      "emoji": "🍛",
+      "items": [
+        { "id": "rice-bowl", "name": "Rice Bowl (Fried Rice + Chicken)", "price": 5.0, "description": "Full meal, full smile • includes drink" },
+        { "id": "spaghetti", "name": "Spaghetti", "price": 3.0, "description": "Noodles of joy, Bengali style" },
+        { "id": "thai-soup-wonton", "name": "Thai Soup with wonton", "price": 5.0, "description": "Lightly spicy thai soup with wontons" },
+        { "id": "hasher-mangso-chaler-ruti", "name": "Hasher mangso with chaler ruti", "price": 6.0, "description": "Spicy duck curry served with rice flatbread" },
+        { "id": "chaler-ruti-gorur-kalia", "name": "Chaler ruti with Gorur kalia vuna", "price": 6.0, "description": "Traditional beef kalia vuna with rice bread" },
+        { "id": "halim", "name": "Halim", "price": 4.0, "description": "The perfect comfort in a bowl" }
+      ]
+    },
+    {
+      "id": "juices",
+      "name": "Juice",
+      "emoji": "🍹",
+      "items": [
+        { "id": "kala-jam-juice", "name": "Kalo Jam Juice", "price": 4.0, "description": "Bold & tangy plum blast" },
+        { "id": "watermelon-juice", "name": "Watermelon Juice", "price": 4.0, "description": "Cool & juicy melon rush" },
+        { "id": "mango-juice", "name": "Mango Juice", "price": 4.0, "description": "Golden sip of summer" },
+        { "id": "papaya-juice", "name": "Papaya Juice", "price": 4.0, "description": "Tropical smooth & sweet" },
+        { "id": "orange-juice", "name": "Orange Juice", "price": 4.0, "description": "Citrus sunshine splash" },
+        { "id": "carrot-juice", "name": "Carrot Juice", "price": 4.0, "description": "Fresh glow in a glass" },
+        { "id": "kothbel-juice", "name": "Kothbel Juice", "price": 4.0, "description": "Rustic & refreshing bel chill" },
+        { "id": "pomegranate-juice", "name": "Pomegranate Juice", "price": 4.0, "description": "Ruby rich & refreshing" },
+        { "id": "strawberry-juice", "name": "Strawberry Juice", "price": 4.0, "description": "Sweet berry breeze" },
+        { "id": "mint-lemon-juice", "name": "Mint/Lemon Juice", "price": 4.0, "description": "Zesty mint-lemon sparkle" },
+        { "id": "green-coconut", "name": "Green coconut", "price": 5.0, "description": "Cool. Fresh. Natural." }
+      ]
+    },
+    {
+      "id": "desi-delights",
+      "name": "Desi Delights",
+      "emoji": "🍧",
+      "items": [
+        { "id": "madhu-vaat", "name": "Madhu Vaat", "price": 3.0, "description": "Sweet simplicity of rice" },
+        { "id": "faluda", "name": "Faluda", "price": 5.0, "description": "Layered love in a glass" },
+        { "id": "khaja", "name": "Khaja", "price": 2.0, "description": "Crunchy layers of sweet bliss" },
+        { "id": "pudding", "name": "Pudding", "price": 2.0, "description": "Silky sweet satisfaction" },
+        { "id": "doi-cera", "name": "Doi Cera", "price": 5.0, "description": "Cool, creamy, classic bengali" },
+        { "id": "finni", "name": "Finni", "price": 3.0, "description": "Traditional sweet threads of joy" },
+        { "id": "butter-bon", "name": "Butter bon", "price": 2.0, "description": "Crispy & sweet!" }
+      ]
+    },
+    {
+      "id": "desi-pitha",
+      "name": "Desi Pitha",
+      "emoji": "🥮",
+      "items": [
+        { "id": "taal-pitha", "name": "Taal Pitha", "price": 2.0, "description": "Rustic palm-sweet bite" },
+        { "id": "binni-chaler-pitha", "name": "Binni Chaler Pitha", "price": 2.0, "description": "1 pc £2 • 2 pcs £3 • sticky rice perfection" },
+        { "id": "fuljhuri-pitha", "name": "Fuljhuri pitha", "price": 2.0, "description": "Crispy, sweet, and full of tradition" },
+        { "id": "pakon-pitha", "name": "Pakon Pitha", "price": 2.0, "description": "Crispy & sweet!" },
+        { "id": "chitoi-pitha", "name": "Chitoi Pitha", "price": 2.0, "description": "Soft and simple" },
+        { "id": "puli-pitha", "name": "Puli Pitha", "price": 2.0, "description": "Sweet, stuffed joy!" },
+        { "id": "nokshi-pitha", "name": "Nokshi Pitha", "price": 2.0, "description": "Art you can eat" },
+        { "id": "vapa-pitha", "name": "Vapa Pitha", "price": 2.0, "description": "Soft, warm, deshi bite" }
+      ]
+    },
+    {
+      "id": "snacks",
+      "name": "Snacks, Rolls & Chaat",
+      "emoji": "🥙",
+      "items": [
+        { "id": "bhel-puri", "name": "Bhel Puri", "price": 5.0, "description": "Crunchy, tangy chaat love – 4 pcs" },
+        { "id": "chicken-beef-roll", "name": "Chicken/Beef Roll", "price": 2.0, "description": "Savory rolls with a deshi punch" },
+        { "id": "fuchka", "name": "Fuchka (Panipuri)", "price": 5.0, "description": "Crispy shells, spicy thrill – 7 pcs" },
+        { "id": "kebab-roll", "name": "Kebab Roll (with Roti/Paratha)", "price": 3.0, "description": "Grilled deshi wrap magic" },
+        { "id": "jhal-muri", "name": "Jhal Muri (Old Dhaka style)", "price": 3.0, "description": "Muri with nostalgia & heat" },
+        { "id": "veg-samosa-chaat", "name": "Veg Samosa Chaat", "price": 5.0, "description": "Samosa goes chaat mode!" },
+        { "id": "dahi-papdi", "name": "Dahi Papdi", "price": 4.0, "description": "Creamy, crisp, chaat-tastic!" },
+        { "id": "corn-chaat", "name": "Corn Chaat", "price": 5.0, "description": "Sweet corn meets spicy deshi style" },
+        { "id": "chana-piyaju", "name": "Chana & Piyaju", "price": 3.0, "description": "Rainy day duo of joy!" },
+        { "id": "chicken-bread", "name": "Chicken Bread", "price": 2.0, "description": "Fluffy bread hugging juicy chicken" },
+        { "id": "singra-samosa", "name": "Singra Samosa (2 pcs)", "price": 1.5, "description": "Golden crispy goodness" },
+        { "id": "koliza-singara", "name": "Koliza singara", "price": 2.0, "description": "Crispy pastry filled with flavorful spiced liver – a bold snack twist!" },
+        { "id": "chinese-wonton", "name": "Chinese Crispy Wonton", "price": 2.0, "description": "Crunch outside, juicy inside" }
+      ]
+    },
+    {
+      "id": "drinks",
+      "name": "Drinks & Water",
+      "emoji": "🥤",
+      "items": [
+        { "id": "water", "name": "Water", "price": 1.0, "description": "Stay hydrated, stay cool" },
+        { "id": "soft-drinks", "name": "Soft Drinks", "price": 1.0, "description": "Fizzy favourites for all" }
+      ]
+    }
+  ]
+}

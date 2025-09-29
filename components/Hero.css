@@ -1,0 +1,345 @@
+.hero {
+  background: linear-gradient(135deg, #3c9a42 0%, #452825 100%);
+  padding: 120px 0 80px;
+  min-height: 80vh;
+  display: flex;
+  align-items: center;
+}
+
+.hero-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 60px;
+  align-items: center;
+  position: relative; /* container for absolute doodles */
+}
+
+/* bring main hero content above decorative doodles */
+.hero-content {
+  color: white;
+  position: relative;
+  z-index: 3;
+}
+
+.hero-title {
+  font-size: 3rem;
+  font-weight: bold;
+  margin-bottom: 20px;
+  line-height: 1.2;
+}
+
+.accent {
+  color: #f29342;
+}
+
+.hero-subtitle {
+  font-size: 1.3rem;
+  margin-bottom: 20px;
+  color: #f29342;
+  font-weight: 500;
+}
+
+.hero-description {
+  font-size: 1.1rem;
+  line-height: 1.6;
+  margin-bottom: 40px;
+  opacity: 0.9;
+}
+
+.hero-buttons {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.btn {
+  padding: 15px 30px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  text-decoration: none;
+  border-radius: 50px;
+  transition: all 0.3s ease;
+  display: inline-block;
+  text-align: center;
+  border: none;
+  cursor: pointer;
+}
+
+.btn-primary {
+  background-color: #f29342;
+  color: white;
+}
+
+.btn-primary:hover {
+  background-color: #e8833a;
+  transform: translateY(-2px);
+}
+
+.btn-secondary {
+  background-color: transparent;
+  color: white;
+  border: 2px solid #f29342;
+}
+
+.btn-secondary:hover {
+  background-color: #f29342;
+  transform: translateY(-2px);
+}
+
+.hero-image {
+  text-align: center;
+  position: relative;
+  z-index: 2; /* keep logo above doodles */
+}
+
+.hero-logo {
+  width: 360px;
+  max-width: 60%;
+  height: auto;
+  display: inline-block;
+  filter: drop-shadow(0 10px 30px rgba(0,0,0,0.25));
+  position: relative;
+  z-index: 4;
+}
+
+.hero-doodles {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 0; /* keep doodles behind content */
+}
+
+.doodle {
+  position: absolute;
+  font-size: var(--doodle-size, 18px);
+  color: rgba(255,255,255,0.65);
+  opacity: 0.65;
+  display: inline-block;
+  transform: rotate(var(--doodle-rot, -10deg));
+  transition: transform 0.25s ease;
+}
+
+/* floating animation */
+.doodle {
+  animation: floatY 4s ease-in-out infinite;
+}
+
+@keyframes floatY {
+  0% { transform: translateY(0) rotate(-8deg); }
+  50% { transform: translateY(-8px) rotate(-2deg); }
+  100% { transform: translateY(0) rotate(-8deg); }
+}
+
+@media screen and (max-width: 768px) {
+  .hero {
+    padding: 100px 0 60px;
+    min-height: 70vh;
+  }
+
+  .hero-container {
+    grid-template-columns: 1fr;
+    gap: 40px;
+    text-align: center;
+  }
+
+  .hero-title {
+    font-size: 2.2rem;
+  }
+
+  .hero-subtitle {
+    font-size: 1.1rem;
+  }
+
+  .hero-description {
+    font-size: 1rem;
+  }
+
+  .hero-buttons {
+    justify-content: center;
+  }
+
+  .btn {
+    padding: 12px 25px;
+    font-size: 1rem;
+  }
+}
+.hero {
+  background: linear-gradient(135deg, #3c9a42 0%, #452825 100%);
+  padding: 120px 0 80px;
+  min-height: 80vh;
+  display: flex;
+  align-items: center;
+}
+
+.hero-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 60px;
+  align-items: center;
+}
+
+.hero-content {
+  color: white;
+}
+
+.hero-title {
+  font-size: 3rem;
+  font-weight: bold;
+  margin-bottom: 20px;
+  line-height: 1.2;
+}
+
+.accent {
+  color: #f29342;
+}
+
+.hero-subtitle {
+  font-size: 1.3rem;
+  margin-bottom: 20px;
+  color: #f29342;
+  font-weight: 500;
+}
+
+.hero-description {
+  font-size: 1.1rem;
+  line-height: 1.6;
+  margin-bottom: 40px;
+  opacity: 0.9;
+}
+
+.hero-buttons {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.btn {
+  padding: 15px 30px;
+  font-size: 1.1rem;
+
+/* bring main hero content above decorative doodles */
+.hero-content { position: relative; z-index: 3; }
+  font-weight: 600;
+  text-decoration: none;
+  border-radius: 50px;
+
+/* ensure hero image/logo is above doodles */
+.hero-image { position: relative; z-index: 2; }
+  transition: all 0.3s ease;
+  display: inline-block;
+  text-align: center;
+  border: none;
+  cursor: pointer;
+}
+
+.btn-primary {
+  background-color: #f29342;
+  color: white;
+}
+
+.btn-primary:hover {
+  background-color: #e8833a;
+  transform: translateY(-2px);
+}
+  transition: transform 0.25s ease; /* subtle smoothness */
+
+.btn-secondary {
+  background-color: transparent;
+  color: white;
+  border: 2px solid #f29342;
+}
+
+  position: relative;
+  z-index: 4;
+.btn-secondary:hover {
+  background-color: #f29342;
+  transform: translateY(-2px);
+}
+
+.hero-image {
+  text-align: center;
+}
+
+.hero-logo {
+  width: 360px;
+  max-width: 60%;
+  height: auto;
+  display: inline-block;
+  filter: drop-shadow(0 10px 30px rgba(0,0,0,0.25));
+}
+
+.hero-doodles {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.doodle {
+  position: absolute;
+  font-size: var(--doodle-size, 18px);
+  color: rgba(255,255,255,0.65);
+  opacity: 0.65;
+  display: inline-block;
+  transform: rotate(var(--doodle-rot, -10deg));
+}
+
+/* floating animation */
+.doodle {
+  animation: floatY 4s ease-in-out infinite;
+}
+
+@keyframes floatY {
+  0% { transform: translateY(0) rotate(-8deg); }
+  50% { transform: translateY(-8px) rotate(-2deg); }
+  100% { transform: translateY(0) rotate(-8deg); }
+}
+
+/* adjust layout to allow absolute doodles */
+.hero-container { position: relative; }
+
+@media screen and (max-width: 768px) {
+  .hero {
+    padding: 100px 0 60px;
+    min-height: 70vh;
+  }
+
+  .hero-container {
+    grid-template-columns: 1fr;
+    gap: 40px;
+    text-align: center;
+  }
+
+  .hero-title {
+    font-size: 2.2rem;
+  }
+
+  .hero-subtitle {
+    font-size: 1.1rem;
+  }
+
+  .hero-description {
+    font-size: 1rem;
+  }
+
+  .hero-buttons {
+    justify-content: center;
+  }
+
+  .btn {
+    padding: 12px 25px;
+    font-size: 1rem;
+  }
+}

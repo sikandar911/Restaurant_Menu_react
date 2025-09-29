@@ -1,0 +1,164 @@
+.popular-items {
+  padding: 80px 0;
+  background-color: white;
+}
+
+.popular-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+  text-align: center;
+}
+
+.popular-title {
+  font-size: 2.5rem;
+  font-weight: bold;
+  color: #452825;
+  margin-bottom: 20px;
+}
+
+.popular-subtitle {
+  font-size: 1.2rem;
+  color: #666;
+  margin-bottom: 60px;
+  max-width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.popular-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 30px;
+  margin-bottom: 60px;
+}
+
+.popular-card {
+  background: white;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+}
+
+.popular-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+}
+
+.popular-image {
+  position: relative;
+  height: 200px;
+  overflow: hidden;
+}
+
+.popular-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+.popular-card:hover .popular-image img {
+  transform: scale(1.1);
+}
+
+.popular-overlay {
+  position: absolute;
+  top: 15px;
+  left: 15px;
+}
+
+.popular-category {
+  background-color: #3c9a42;
+  color: white;
+  padding: 5px 12px;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  font-weight: 500;
+}
+
+.popular-content {
+  padding: 25px 20px;
+  text-align: left;
+}
+
+.popular-name {
+  font-size: 1.3rem;
+  font-weight: 600;
+  color: #452825;
+  margin-bottom: 10px;
+}
+
+.popular-description {
+  font-size: 0.95rem;
+  color: #666;
+  line-height: 1.5;
+  margin-bottom: 15px;
+}
+
+.popular-price {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #f29342;
+}
+
+.popular-cta {
+  margin-top: 40px;
+}
+
+.btn {
+  padding: 15px 30px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  text-decoration: none;
+  border-radius: 50px;
+  transition: all 0.3s ease;
+  display: inline-block;
+  text-align: center;
+  border: none;
+  cursor: pointer;
+}
+
+.btn-primary {
+  background-color: #f29342;
+  color: white;
+}
+
+.btn-primary:hover {
+  background-color: #e8833a;
+  transform: translateY(-2px);
+}
+
+@media screen and (max-width: 768px) {
+  .popular-items {
+    padding: 60px 0;
+  }
+
+  .popular-title {
+    font-size: 2rem;
+  }
+
+  .popular-subtitle {
+    font-size: 1.1rem;
+    margin-bottom: 40px;
+  }
+
+  .popular-grid {
+    grid-template-columns: 1fr;
+    gap: 25px;
+    margin-bottom: 40px;
+  }
+
+  .popular-image {
+    height: 180px;
+  }
+
+  .popular-content {
+    padding: 20px 15px;
+  }
+
+  .popular-name {
+    font-size: 1.2rem;
+  }
+}
